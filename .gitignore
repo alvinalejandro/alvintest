@@ -1,0 +1,27 @@
+credentials
+config
+# Terraform state
+*.tfstate
+*.tfstate.*
+
+# Crash logs
+crash.log
+*.crash
+*.history
+# Terraform variable files
+# *.tfvars
+# *.tfvars.json
+
+# Terraform CLI local files
+.terraform/
+.terraform.lock.hcl
+
+# Override files (used locally, not meant for team sharing)
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Plan output
+*.tfplan
+tfplan
